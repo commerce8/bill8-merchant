@@ -10,7 +10,7 @@ everything the merchant needs to run their commerce operation.
   side through typed BFF clients (no direct service access).
 - **Operational drill-down** - from a settlement total to the
   individual charges behind it, every level audited.
-- **RFW-native** - the merchant-facing surfaces ride the vertical's
+- **SDUI-native** - the merchant-facing surfaces ride the vertical's
   admin definitions where applicable.
 
 ## Full documentation
